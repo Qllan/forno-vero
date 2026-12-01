@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню пиццерии Forno Vero — фильтр пиццы, пасты и закусок в Уфе</title>
+  <meta name="description" content="Актуальное меню Forno Vero с фильтром по категориям, особенностям вкуса и поиском по названию и составу: Маргарита DOC, Дьявола, Карбонара и закуски.">
+  <link rel="canonical" href="https://qllan.github.io/forno-vero/menu.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Forno Vero</span>
+        <span class="brand-sub">Пиццерия · Уфа</span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="menu.html" aria-current="page">Меню</a>
+        <a href="catering-and-sets.html">Комбо и цены</a>
+        <a href="about.html">О ресторане</a>
+        <a href="journal.html">Журнал</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="contacts.html#booking" class="btn btn-sm nav-cta-mobile">Забронировать стол</a>
+      </nav>
+      <a href="contacts.html#booking" class="btn btn-sm header-cta">Забронировать</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">Каталог блюд</p>
+        <h1>Меню ресторана</h1>
+        <p class="lead">Выберите категорию, особенность вкуса или введите название и ингредиент — список обновится мгновенно.</p>
+
+        <div class="filter-bar" role="region" aria-label="Фильтр меню">
+          <div class="filter-group">
+            <span class="kicker kicker-inline">Категория</span>
+            <div class="filter-pills">
+              <button type="button" class="pill-btn active" data-filter-cat="all" aria-pressed="true">Все</button>
+              <button type="button" class="pill-btn" data-filter-cat="pizza" aria-pressed="false">Пицца</button>
+              <button type="button" class="pill-btn" data-filter-cat="pasta" aria-pressed="false">Паста</button>
+              <button type="button" class="pill-btn" data-filter-cat="starter" aria-pressed="false">Закуски</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="kicker kicker-inline">Особенность</span>
+            <div class="filter-pills">
+              <button type="button" class="pill-btn active" data-filter-tag="all" aria-pressed="true">Любая</button>
+              <button type="button" class="pill-btn" data-filter-tag="classic" aria-pressed="false">Классика</button>
+              <button type="button" class="pill-btn" data-filter-tag="spicy" aria-pressed="false">Острая</button>
+              <button type="button" class="pill-btn" data-filter-tag="veg" aria-pressed="false">Вегетарианская</button>
+            </div>
+          </div>
+
+          <div class="field field-grow">
+            <label for="menu-search">Поиск по названию или составу</label>
+            <input id="menu-search" class="input" type="search" placeholder="Например: Маргарита, базилик, сыр">
+          </div>
+        </div>
+
+        <div class="menu-meta-row">
+          <p id="menu-count" class="muted text-sm m-0" role="status" aria-live="polite">Найдено блюд: 6</p>
+          <button type="button" id="menu-reset-inline" class="btn btn-outline btn-sm hidden">Сбросить фильтр</button>
+        </div>
+
+        <div id="menu-grid" class="grid-3">
+          <article class="card" data-dish data-cat="pizza" data-tags="classic veg" data-title="Маргарита DOC" data-search="томаты san marzano моцарелла базилик оливковое масло вегетарианская">
+            <div class="card-media"><img src="images/margherita-doc.jpg" alt="Пицца Маргарита DOC с базиликом и моцареллой на керамической тарелке" width="960" height="720" class="photo"></div>
+            <div class="tags"><span class="tag">Пицца</span><span class="tag">Классика</span><span class="tag">Вегетарианская</span><span class="tag">420 г</span></div>
+            <h2>Маргарита DOC</h2>
+            <p class="muted">Томаты San Marzano, моцарелла fior di latte, базилик и оливковое масло.</p>
+            <div class="price">620 ₽</div>
+            <a href="pizza-margherita.html" class="link-accent">Подробнее о блюде →</a>
+          </article>
+
+          <article class="card" data-dish data-cat="pizza" data-tags="spicy" data-title="Пицца Дьявола" data-search="салями пепперони чили острая томатный соус моцарелла">
+            <div class="card-media"><img src="images/oven-hero.jpg" alt="Выпечка неаполитанской пиццы на лопате в раскалённой дровяной печи" width="960" height="720" class="photo" loading="lazy"></div>
+            <div class="tags"><span class="tag">Пицца</span><span class="tag">Острая</span><span class="tag">450 г</span></div>
+            <h2>Пицца Дьявола</h2>
+            <p class="muted">Острая салями пепперони, перец чили, томатный соус и тягучая моцарелла.</p>
+            <div class="price">740 ₽</div>
+            <a href="contacts.html#booking" class="link-accent">Забронировать стол →</a>
+          </article>
+
+          <article class="card" data-dish data-cat="pasta" data-tags="classic" data-title="Ригатони Карбонара" data-search="паста гуанчале желток пекорино чёрный перец">
+            <div class="card-media"><img src="images/pasta-carbonara.jpg" alt="Домашняя паста Ригатони Карбонара с пекорино и чёрным перцем" width="960" height="720" class="photo" loading="lazy"></div>
+            <div class="tags"><span class="tag">Паста</span><span class="tag">Классика</span><span class="tag">310 г</span></div>
+            <h2>Ригатони Карбонара</h2>
+            <p class="muted">Паста ручной работы, обжаренный гуанчале, яичный желток и сыр пекорино.</p>
+            <div class="price">690 ₽</div>
+            <a href="contacts.html#booking" class="link-accent">Забронировать стол →</a>
+          </article>
+
+          <article class="card" data-dish data-cat="pizza" data-tags="veg" data-title="Кватро Формаджи" data-search="четыре сыра моцарелла горгонзола пармезан фонтина сливочная">
+            <div class="card-media"><img src="images/margherita-doc.jpg" alt="Неаполитанская пицца с румяными бортами из дровяной печи Forno Vero" width="960" height="720" class="photo" loading="lazy"></div>
+            <div class="tags"><span class="tag">Пицца</span><span class="tag">Вегетарианская</span><span class="tag">430 г</span></div>
+            <h2>Кватро Формаджи</h2>
+            <p class="muted">Сливочная основа, моцарелла, горгонзола, пармезан и выдержанный фонтина.</p>
+            <div class="price">720 ₽</div>
+            <a href="catering-and-sets.html" class="link-accent">Рассчитать на компанию →</a>
+          </article>
+
+          <article class="card" data-dish data-cat="pasta" data-tags="veg" data-title="Тальятелле с песто" data-search="паста базилик кедровые орехи пармезан оливковое масло песто">
+            <div class="card-media"><img src="images/pasta-carbonara.jpg" alt="Свежая домашняя паста из меню ресторана Forno Vero" width="960" height="720" class="photo" loading="lazy"></div>
+            <div class="tags"><span class="tag">Паста</span><span class="tag">Вегетарианская</span><span class="tag">290 г</span></div>
+            <h2>Тальятелле с песто</h2>
+            <p class="muted">Свежий базилик, кедровые орехи, пармезан и оливковое масло холодного отжима.</p>
+            <div class="price">640 ₽</div>
+            <a href="contacts.html#booking" class="link-accent">Забронировать стол →</a>
+          </article>
+
+          <article class="card" data-dish data-cat="starter" data-tags="veg" data-title="Фокачча с розмарином" data-search="лепёшка тесто 48 часов морская соль розмарин закуска">
+            <div class="card-media"><img src="images/dough-48h.jpg" alt="Заготовки теста 48-часовой ферментации для фокаччи и пиццы в деревянном ящике" width="960" height="720" class="photo" loading="lazy"></div>
+            <div class="tags"><span class="tag">Закуски</span><span class="tag">Вегетарианская</span><span class="tag">240 г</span></div>
+            <h2>Фокачча с розмарином</h2>
+            <p class="muted">Пышная лепёшка из теста 48 часов с крупной морской солью и розмарином.</p>
+            <div class="price">340 ₽</div>
+            <a href="article-dough.html" class="link-accent">Узнать про тесто →</a>
+          </article>
+        </div>
+
+        <div id="menu-empty" class="empty-state hidden" role="status" aria-live="polite">
+          <div>
+            <strong>По вашему запросу ничего не найдено.</strong>
+            <p class="muted mt-4 m-0">Попробуйте другое сочетание категории и особенности или сбросьте фильтр.</p>
+          </div>
+          <button type="button" id="menu-reset" class="btn btn-outline btn-sm">Сбросить фильтр</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <p class="kicker">Памятка гостю</p>
+        <h2>Аллергены и особенности подачи</h2>
+        <div class="grid-3 mt-20">
+          <article class="card">
+            <h3>Размер и вес пиццы</h3>
+            <p class="muted m-0">Вся пицца выпекается в одном неаполитанском стандарте 32 см (420–450 г) — оптимально на одного голодного гостя или на двоих к пасте.</p>
+          </article>
+          <article class="card">
+            <h3>Вегетарианские блюда</h3>
+            <p class="muted m-0">Четыре позиции меню не содержат мяса — отметьте чип «Вегетарианская» в фильтре выше, включая классическую Маргариту DOC.</p>
+          </article>
+          <article class="card">
+            <h3>Аллергены</h3>
+            <p class="muted m-0">Во всех блюдах из теста присутствует пшеничный глютен, в пицце и пасте — молочный белок и орехи (в песто). Уточните состав у официанта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Планируете заказ на большую компанию?</h2>
+            <p>Посмотрите наборы и посчитайте итоговую сумму со скидкой 10% или 15% в калькуляторе.</p>
+          </div>
+          <a href="catering-and-sets.html" class="btn">Перейти к калькулятору</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand brand-footer">
+            <span class="brand-name">Forno Vero</span>
+            <span class="brand-sub">Пиццерия · Уфа</span>
+          </a>
+          <p>Неаполитанская пицца на тесте 48-часовой ферментации и домашняя паста из дровяной печи в центре Уфы.</p>
+        </div>
+        <div>
+          <div class="footer-title">Разделы сайта</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О ресторане</a></li>
+            <li><a href="menu.html">Меню ресторана</a></li>
+            <li><a href="pizza-margherita.html">Маргарита DOC</a></li>
+            <li><a href="catering-and-sets.html">Комбо и цены</a></li>
+            <li><a href="journal.html">Журнал о кухне</a></li>
+            <li><a href="article-dough.html">Статья о тесте 48 часов</a></li>
+            <li><a href="contacts.html">Контакты и бронь</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Ресторан в Уфе</div>
+          <ul class="footer-links">
+            <li>г. Уфа, ул. Ленина, 34</li>
+            <li>Ежедневно 12:00–23:00</li>
+            <li><a href="tel:+73472001818">+7 (347) 200-18-18</a></li>
+            <li><a href="mailto:hello@fornovero.example">hello@fornovero.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Учебный демонстрационный проект ПЗ-18 · Фагаманов И., Иванов Б. (9ИСИП-42П-23(27)). Оплата и отправка заявок имитируются.</span>
+        <span>© 2026 Forno Vero</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
