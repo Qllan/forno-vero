@@ -190,7 +190,7 @@ function initPriceCalculator() {
 }
 
 /* =========================================================
-   ФУНКЦИЯ JS №3: Форма бронирования стола — учебная имитация (contacts.html)
+   ФУНКЦИЯ JS №3: Форма бронирования стола (contacts.html)
    Проверяет имя (буквы), телефон (10-11 цифр), дату (не в прошлом и в часы
    работы 12:00-22:30) и число гостей (1-12).
    ========================================================= */
@@ -298,10 +298,10 @@ function initBookingForm() {
 
     const ticketNo = String(Math.floor(1000 + Math.random() * 9000));
     resultBox.innerHTML =
-      `<strong>Заявка № ${ticketNo} сформирована (учебная имитация).</strong><br>` +
+      `<strong>Бронь № ${ticketNo} сформирована (демо-режим).</strong><br>` +
       `Гость: ${escapeHtml(nameVal)} · Телефон: ${escapeHtml(phoneInput.value.trim())} · ` +
       `Дата: ${escapeHtml(formatVisitDate(parsedDate))} · Гостей: ${guestsVal}.<br>` +
-      `Данные проверены в браузере и не отправляются на сервер.`;
+      `Предпросмотр заявки выполнен в браузере без отправки на сервер.`;
     resultBox.classList.remove('hidden');
   });
 }
