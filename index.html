@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preload" as="image" href="images/oven-hero.jpg" fetchpriority="high">
   <title>Forno Vero — неаполитанская пиццерия в Уфе на дровяной печи</title>
   <meta name="description" content="Итальянский ресторан-пиццерия Forno Vero в Уфе: неаполитанская пицца на тесте 48 часов, домашняя паста, комбо на компанию и онлайн-бронь стола.">
   <link rel="canonical" href="https://qllan.github.io/forno-vero/index.html">
@@ -16,7 +17,9 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -57,7 +60,7 @@
           <p class="muted text-sm">пицца от 620 ₽ · дровяная печь · ул. Ленина, 32</p>
         </div>
         <div>
-          <img src="images/oven-hero.jpg" alt="Пиццайоло ставит неаполитанскую пиццу в раскалённую кирпичную дровяную печь" width="960" height="720" class="photo">
+          <img src="images/oven-hero.jpg" fetchpriority="high" alt="Пиццайоло ставит неаполитанскую пиццу в раскалённую кирпичную дровяную печь" width="960" height="720" class="photo">
         </div>
       </div>
     </section>
