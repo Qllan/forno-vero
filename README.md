@@ -16,11 +16,11 @@
 - `sitemap.xml` — карта сайта с полными URL всех 8 страниц.
 
 ## Перечень изображений (`images/`)
-- `oven-hero.jpg` — дровяная кирпичная печь с пиццей на лопате (`index.html`, `menu.html`);
-- `margherita-doc.jpg` — неаполитанская пицца Маргарита DOC с базиликом (`index.html`, `menu.html`, `pizza-margherita.html`);
-- `pasta-carbonara.jpg` — домашняя паста ригатони карбонара (`index.html`, `menu.html`);
-- `dough-48h.jpg` — шарики теста 48-часовой ферментации в деревянном ящике (`index.html`, `about.html`, `menu.html`, `journal.html`, `article-dough.html`);
-- `interior-hall.jpg` — зал ресторана с деревянными столами и открытой печью (`about.html`);
-- `chef-ilham.jpg` — портрет шеф-пиццайоло Ильгама Фагаманова у печи (`about.html`);
-- `chef-bogdan.jpg` — портрет бренд-шефа Богдана Иванова за столом с пастой (`about.html`);
-- `map-lenina-32.jpg` — карта проезда по адресу г. Уфа, ул. Ленина, 32 (`contacts.html`).
+- `oven-hero.webp` — дровяная кирпичная печь с пиццей на лопате (`index.html`, `menu.html`);
+- `margherita-doc.webp` — неаполитанская пицца Маргарита DOC с базиликом (`index.html`, `menu.html`, `pizza-margherita.html`);
+- `pasta-carbonara.webp` — домашняя паста ригатони карбонара (`index.html`, `menu.html`);
+- `dough-48h.webp` — шарики теста 48-часовой ферментации в деревянном ящике (`index.html`, `about.html`, `menu.html`, `journal.html`, `article-dough.html`);
+- `interior-hall.webp` — зал ресторана с деревянными столами и открытой печью (`about.html`);
+- `chef-ilham.webp` — портрет шеф-пиццайоло Ильгама Фагаманова у печи (`about.html`);
+- `chef-bogdan.webp` — портрет бренд-шефа Богдана Иванова за столом с пастой (`about.html`);
+- `map-lenina-32.webp` — карта проезда по адресу г. Уфа, ул. Ленина, 32 (`contacts.html`).
