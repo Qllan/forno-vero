@@ -12,10 +12,21 @@ function initMobileNav() {
   const nav = document.getElementById('site-nav');
   if (!toggle || !nav) return;
 
+  const setMenu = (open) => {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Закрыть' : 'Меню';
+  };
+
   toggle.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
-    toggle.textContent = isOpen ? 'Закрыть' : 'Меню';
+    setMenu(!nav.classList.contains('is-open'));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      setMenu(false);
+      toggle.focus();
+    }
   });
 }
 
