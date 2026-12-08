@@ -18,7 +18,9 @@
 ## Перечень изображений (`images/`)
 - `oven-hero.webp` — дровяная кирпичная печь с пиццей на лопате (`index.html`, `menu.html`);
 - `margherita-doc.webp` — неаполитанская пицца Маргарита DOC с базиликом (`index.html`, `menu.html`, `pizza-margherita.html`);
+- `quattro-formaggi.webp` — сырная пицца Кватро Формаджи (Wikimedia Commons, CC BY-SA, `menu.html`);
 - `pasta-carbonara.webp` — домашняя паста ригатони карбонара (`index.html`, `menu.html`);
+- `pasta-pesto.webp` — вегетарианская паста с зелёным соусом песто, пармезаном и орехами (Wikimedia Commons, CC BY-SA, `menu.html`);
 - `dough-48h.webp` — шарики теста 48-часовой ферментации в деревянном ящике (`index.html`, `about.html`, `menu.html`, `journal.html`, `article-dough.html`);
 - `interior-hall.webp` — зал ресторана с деревянными столами и открытой печью (`about.html`);
 - `chef-ilham.webp` — портрет шеф-пиццайоло Ильгама Фагаманова у печи (`about.html`);
